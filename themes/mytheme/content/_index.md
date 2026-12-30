@@ -7,7 +7,7 @@ draft = false
 Hi! I'm a fourth-year university maths student, so naturally I'm allergic to touching grass. I envision this blog containing both the sort of maths I'm interested in, and the non-maths stuff I like so you'll be assured that I'm not (just) a theorem-proving automaton.
 
 ### What I've recently consumed:
-- Reading several books, and not digesting much. I'm trying a reading journal to help consolidation, we'll see how that goes. 
-- County Championship: we weren't relegated! But we did concede 731 runs in a single innings to Somerset, which was almost a Surrey record. They, in turn, missed out on a first Championship title to Warwickshire, but the race was never really on going into the last round.
-- Listened to some Modest Mouse recently, particularly [King Rat](https://www.youtube.com/watch?v=Qi7KDOAj4Xo). Great, unnerving song, and an even more unnerving video. Also listened to John Prine's debut album.
-- Was recommended Mendelssohn's [Octet for strings in E flat major](https://www.youtube.com/watch?v=KrITNrgQHuE), which is excellent, especially the first movement. I described it as being "violently" or "intensely happy".
+- **Music:** I'm still hooked on all three movements of Aleksandr Scriabin's Piano Concerto in F# Minor.
+- **Film:** I rewatched Kieslowski's *Three Colours Red*, the final movie of his *Three Colours* trilogy yet the first of the three that I watched, bizarrely. I'd love to write an analysis/love-piece on the trilogy someday, but I'll content myself just by saying that *Red* is about brotherhood, the connections that arise between people whose lives don't usually intersect.
+In the case of this movie, it is between a young woman (played by Irène Jacob) who's trying to navigate her family problems and her clingy-yet-absent boyfriend; and a retired judge (Jean-Louis Trintignant!) who's become quite the misanthrope -- he lives alone with a dog he's not particularly keen on, wiretapping his neighbours' phone lines.
+- **Gaming:** Restarted a Dark Souls II playthrough with a DEX build, and I blazed through most of the main game and struggled through two of the DLCs, then gave up at the Smelter Demon boss fight in Crown of the Old Iron King.
